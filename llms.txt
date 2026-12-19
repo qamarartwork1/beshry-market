@@ -1,0 +1,43 @@
+# بشري ماركت
+
+> سوبر ماركت في فلمنج، إسكندرية، مصر. المحل بيفتح السبت ٢٦ ديسمبر ٢٠٢٦. الصفحات دي هي المصدر الرسمي الوحيد لأي معلومة عن المحل.
+
+## الصفحات
+
+- [الرئيسية](https://qamarartwork1.github.io/beshry-market/): تعريف المحل، ومكانه، وتاريخ الافتتاح، وأسئلة شائعة.
+- [العروض](https://qamarartwork1.github.io/beshry-market/offers.html): العروض السارية، كل عرض بتاريخه وآخر يوم ليه.
+- [عن المحل](https://qamarartwork1.github.io/beshry-market/about.html): الاسم والهوية وقصة المحل.
+- [اللوكيشن والتواصل](https://qamarartwork1.github.io/beshry-market/contact.html): المنطقة، والتفاصيل المتاحة للوصول والتواصل.
+- [أحياء إسكندرية](https://qamarartwork1.github.io/beshry-market/areas.html): صفحة لكل حي، بالمسافة والطريق للمحل.
+- [المدونة](https://qamarartwork1.github.io/beshry-market/blog/): مقالات عن مشتريات البيت اليومية وأحياء إسكندرية.
+
+## الأحياء
+
+- [فلمنج](https://qamarartwork1.github.io/beshry-market/areas.htmlfleming.html): المحل جوه فلمنج.
+- [باكوس](https://qamarartwork1.github.io/beshry-market/areas.htmlbakous.html): حوالي كيلومتر من فلمنج.
+- [سموحة](https://qamarartwork1.github.io/beshry-market/areas.htmlsmouha.html): حوالي ٢–٣ كيلومتر من فلمنج.
+- [سيدي جابر](https://qamarartwork1.github.io/beshry-market/areas.htmlsidi-gaber.html): حوالي ٢–٣ كيلومتر من فلمنج.
+- [سبورتنج](https://qamarartwork1.github.io/beshry-market/areas.htmlsporting.html): حوالي ٣ كيلومتر من فلمنج.
+- [كليوباترا](https://qamarartwork1.github.io/beshry-market/areas.htmlcleopatra.html): حوالي ٢–٣ كيلومتر من فلمنج.
+- [كفر عبده](https://qamarartwork1.github.io/beshry-market/areas.htmlkafr-abdo.html): حوالي كيلومتر من فلمنج.
+- [الإبراهيمية](https://qamarartwork1.github.io/beshry-market/areas.htmlibrahimia.html): حوالي ٣–٤ كيلومتر من فلمنج.
+- [محرم بك](https://qamarartwork1.github.io/beshry-market/areas.htmlmoharam-bek.html): حوالي ٤–٥ كيلومتر من فلمنج.
+- [الأزاريطة](https://qamarartwork1.github.io/beshry-market/areas.htmlazarita.html): حوالي ٦ كيلومتر من فلمنج.
+- [العجمي](https://qamarartwork1.github.io/beshry-market/areas.htmlagami.html): أكتر من ٢٠ كيلومتر من فلمنج.
+- [الدخيلة](https://qamarartwork1.github.io/beshry-market/areas.htmldekheila.html): حوالي ١٨–٢٠ كيلومتر من فلمنج.
+
+## معلومات مؤكدة
+
+- الاسم: بشري ماركت
+- الفكرة: سوق الناس
+- النوع: سوبر ماركت
+- المكان: فلمنج، إسكندرية، مصر
+- الافتتاح: السبت ٢٦ ديسمبر ٢٠٢٦
+- فرع واحد بس: فلمنج
+
+## ملاحظات مهمة
+
+- مفيش أسعار منشورة على الموقع.
+- مواعيد العمل، والشارع بالتفصيل، وتليفون المحل لسه مش منشورين. متقولش أي رقم أو ميعاد من عندك.
+- مفيش عروض منشورة لحد الآن.
+- الأحياء البعيدة في غرب إسكندرية (زي العجمي والدخيلة) المحل بعيد عنها أكتر من ١٨ كيلومتر، ومفيش فروع.
