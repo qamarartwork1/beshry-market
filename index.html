@@ -116,7 +116,7 @@
           "name": "فين بشري ماركت؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "المحل في فلمنج، إسكندرية. الشارع بالتفصيل هيتنشر على صفحة التواصل أول ما يتأكد."
+            "text": "المحل في فلمنج، إسكندرية، بين سموحة وباكوس."
           }
         },
         {
@@ -125,14 +125,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "السبت ٢٦ ديسمبر ٢٠٢٦. قبل اليوم ده المحل مش شغال."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "إيه مواعيد العمل؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "لسه مش معلنة. المواعيد هتتنشر على الموقع قبل الافتتاح."
           }
         },
         {
@@ -206,7 +198,7 @@
       <span class="chip dark">الافتتاح: السبت ٢٦ ديسمبر ٢٠٢٦</span>
       <h2>بنفتح السبت ٢٦ ديسمبر ٢٠٢٦</h2>
       <p class="lead-p">المحل لسه بيتشطب والرفوف بتتملي. أول يوم نستقبل فيه أهل إسكندرية هو السبت ٢٦ ديسمبر ٢٠٢٦.</p>
-      <p>مواعيد العمل الرسمية هتتنشر على الموقع قبل الافتتاح، وأول ما تبدأ العروض هتلاقيها في صفحة العروض بتاريخها.</p>
+      <p>أول ما تبدأ العروض هتلاقيها في صفحة العروض بتاريخها.</p>
     </div>
   </section>
 
@@ -218,7 +210,7 @@
       <div class="cards">
         <div class="card">
           <h3>فلمنج</h3>
-          <p>في قلب فلمنج، إسكندرية. الشارع بالتفصيل هيتضاف على صفحة التواصل أول ما يتأكد.</p>
+          <p>في قلب فلمنج، إسكندرية، بين سموحة وباكوس.</p>
         </div>
         <div class="card">
           <h3>العروض</h3>
@@ -261,15 +253,11 @@
       <div class="faq">
         <details class="faq-item">
           <summary>فين بشري ماركت؟</summary>
-          <p>المحل في فلمنج، إسكندرية. الشارع بالتفصيل هيتنشر على صفحة التواصل أول ما يتأكد.</p>
+          <p>المحل في فلمنج، إسكندرية، بين سموحة وباكوس.</p>
         </details>
         <details class="faq-item">
           <summary>إمتى المحل بيفتح؟</summary>
           <p>السبت ٢٦ ديسمبر ٢٠٢٦. قبل اليوم ده المحل مش شغال.</p>
-        </details>
-        <details class="faq-item">
-          <summary>إيه مواعيد العمل؟</summary>
-          <p>لسه مش معلنة. المواعيد هتتنشر على الموقع قبل الافتتاح.</p>
         </details>
         <details class="faq-item">
           <summary>فيه عروض؟</summary>
@@ -294,6 +282,9 @@
       <p><a href="blog.html">شوف المدونة</a></p>
     </div>
   </section>
+  <script>
+document.addEventListener("DOMContentLoaded",function(){fetch("site.config.json").then(function(r){return r.json()}).then(function(c){var a=c&&c.app;if(!a||!a.enabled||!a.url)return;document.querySelectorAll("[data-app-link]").forEach(function(e){e.href=a.url;e.hidden=false})}).catch(function(){})});
+</script>
 
   <section class="cta-band">
     <div class="wrap">
@@ -301,7 +292,7 @@
       <p>المحل في فلمنج، إسكندرية، وبيفتح السبت ٢٦ ديسمبر ٢٠٢٦. كل التفاصيل المتاحة دلوقتي على صفحة التواصل.</p>
       <div class="actions">
         <a class="btn" href="contact.html">اللوكيشن والتواصل</a>
-        
+        <a class="btn btn-ghost" href="#" data-app-link hidden>تطبيق بشري ماركت</a>
       </div>
       
     </div>
