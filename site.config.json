@@ -7,8 +7,8 @@
     "tiktok": null,
     "googleMaps": null
   },
-  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%84%D9%85%D9%86%D8%AC%D8%8C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9",
-  "_mapUrlNote": "مؤقت: بيفتح بحث خرائط جوجل على منطقة فلمنج. يتستبدل بلينك المحل نفسه أول ما يبقى فيه بين على الخريطة.",
+  "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=31.2331349,29.9628892",
+  "_mapUrlNote": "لينك المحل نفسه على خرائط جوجل (بازار بشرى، ٩٨ شارع الشعراوي، فلمنج) — إحداثيات متأكد منها من تبويب المكان اللي صاحبه بعته. الاتجاهات تفتح على طول.",
   "app": {
     "enabled": false,
     "url": null,
