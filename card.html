@@ -61,5 +61,27 @@
       </div>
     </div>
   </div>
+<script>
+(function(){
+  var el=document.querySelector('.card-bleed');
+  var bw=el.offsetWidth, bh=el.offsetHeight;
+  function fit(){
+    var pad=14, s=Math.min((window.innerWidth-pad*2)/bw, 1.6), w=bw*s, h=bh*s;
+    el.style.position='absolute';
+    el.style.margin='0';
+    el.style.left=((window.innerWidth-w)/2)+'px';
+    el.style.top=Math.max(pad,(window.innerHeight-h)/2)+'px';
+    el.style.transformOrigin='top left';
+    el.style.transform='scale('+s+')';
+    document.body.style.height=Math.max(window.innerHeight, h+pad*2)+'px';
+    document.body.style.overflow='hidden';
+    document.body.style.display='block';
+    document.body.style.minHeight='0';
+  }
+  fit();
+  window.addEventListener('resize',fit);
+  window.addEventListener('orientationchange',fit);
+})();
+</script>
 </body>
 </html>
