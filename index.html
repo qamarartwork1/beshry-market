@@ -218,6 +218,62 @@
     </div>
   </section>
 
+  <section class="ny-band" aria-labelledby="ny-title">
+    <div class="wrap ny-inner">
+      <div class="ny-art">
+<svg class="ny-tree" viewBox="0 0 128 172" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شجرة كريسمس بهوية بشري ماركت">
+  <defs>
+    <linearGradient id="stGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC928"/>
+      <stop offset="1" stop-color="#D9A514"/>
+    </linearGradient>
+    <radialGradient id="stGlow" cx="50%" cy="42%" r="52%">
+      <stop offset="0" stop-color="#FFC928" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#FFC928" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="88" r="60" fill="url(#stGlow)"/>
+  <path d="M64 9 L66.7 16.3 L74.5 16.6 L68.4 21.4 L70.5 28.9 L64 24.6 L57.5 28.9 L59.6 21.4 L53.5 16.6 L61.3 16.3 Z" fill="url(#stGold)"/>
+  <path d="M64 33 L46 73 L82 73 Z" fill="#0C3445" stroke="url(#stGold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M64 57 L38 105 L90 105 Z" fill="#0C3445" stroke="url(#stGold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M64 87 L28 139 L100 139 Z" fill="#0C3445" stroke="url(#stGold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="57" y="139" width="14" height="13" rx="2.5" fill="#7A5C0A"/>
+  <path d="M42 155 H86" stroke="url(#stGold)" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+  <g fill="#FFC928">
+    <circle cx="56" cy="65" r="2.7"/>
+    <circle cx="72" cy="69" r="2.3"/>
+    <circle cx="48" cy="96" r="2.7"/>
+    <circle cx="80" cy="93" r="2.3"/>
+    <circle cx="64" cy="99" r="2.2"/>
+    <circle cx="41" cy="129" r="2.7"/>
+    <circle cx="88" cy="127" r="2.3"/>
+    <circle cx="64" cy="121" r="2.2"/>
+  </g>
+  <g fill="#F8F7F2" opacity=".9">
+    <circle cx="64" cy="47" r="1.6"/>
+    <circle cx="60" cy="82" r="1.6"/>
+    <circle cx="68" cy="112" r="1.6"/>
+  </g>
+</svg>
+      </div>
+      <div class="ny-copy">
+        <span class="ny-kicker">بشري ماركت · رأس السنة</span>
+        <h2 id="ny-title">كل سنة وإنت طيب</h2>
+        <p class="ny-lead">عروض الافتتاح مستمرة معاك لحد الأحد ١٠ يناير ٢٠٢٧ — نفس الخصومات اللي اتعودت عليها، من غير أي تعقيد.</p>
+        <ul class="ny-list">
+          <li><b>٢٥ جنيه</b> خصم على أول أوردر من التطبيق قيمته ٢٠٠ جنيه أو أكتر</li>
+          <li><b>٧٥ جنيه</b> خصم على أول أوردر قيمته ٥٠٠ جنيه أو أكتر</li>
+          <li><b>توصيل مجاني</b> لحد آخر يوم في الحملة</li>
+        </ul>
+        <p class="ny-fine">خصم أول أوردر مرة واحدة لكل جهاز. السجاير مستبعدة من كل الخصومات، وقيمتها مش محسوبة ضمن حد ٢٠٠ أو ٥٠٠ جنيه.</p>
+        <div class="actions">
+          <a class="btn" href="offers">كل العروض وتفاصيلها</a>
+          <a class="btn btn-ghost" href="https://beshry-app.pages.dev/" target="_blank" rel="noopener">اطلب من التطبيق</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <span class="chip dark">الافتتاح: الثلاثاء ٢٩ ديسمبر ٢٠٢٦</span>
@@ -388,5 +444,10 @@ document.addEventListener("DOMContentLoaded",function(){fetch("site.config.json"
     <p class="copy">آخر تحديث للموقع: <span class="nw">٢٧ ديسمبر ٢٠٢٦</span></p>
   </div>
 </footer>
+<script>
+/* شريط رأس السنة بيختفي لوحده بعد ١٠ يناير ٢٠٢٧ (نفس تاريخ التطبيق) */
+(function(){try{var t=new Date().toISOString().slice(0,10);
+  if(t>'2027-01-10'){var b=document.querySelector('.ny-band');if(b&&b.parentNode)b.parentNode.removeChild(b);}}catch(e){}})();
+</script>
 </body>
 </html>
